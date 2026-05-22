@@ -1,6 +1,6 @@
 # Reem Hatem Zekry
 
-AI Engineer | Data Scientist | AI Researcher
+Data Scientist | AI Engineer | AI Researcher
 
 Focused on building intelligent AI systems using Deep Learning, Machine Learning, Data Science, and Generative AI to solve real-world healthcare and business challenges.
 
@@ -11,13 +11,13 @@ Focused on building intelligent AI systems using Deep Learning, Machine Learning
 I am an AI Engineer and Data Scientist passionate about developing impactful AI solutions and conducting research in advanced artificial intelligence domains.
 
 My interests include:
+- Data Science
 - Deep Learning & Neural Networks
 - Generative AI & Agentic Systems
-- Medical Image Processing
-- Reinforcement Learning
 - Multimodal AI Systems
 - Explainable Artificial Intelligence (XAI)
-- Data Science & Predictive Analytics
+- Medical Image Processing
+- Reinforcement Learning
 
 I enjoy transforming research ideas into scalable and practical applications with a strong focus on innovation, optimization, and real-world impact.
 
@@ -123,16 +123,6 @@ Generative AI, Agentic AI, Deep Learning, Computer Vision, Reinforcement Learnin
 - AI Research & Publications
 - Intelligent Healthcare Applications
 - Generative AI & Agentic Systems
-
----
-
-## GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=eng-reemhatemzekry&show_icons=true&theme=tokyonight)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=eng-reemhatemzekry&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=eng-reemhatemzekry&layout=compact&theme=tokyonight)
 
 ---
 
