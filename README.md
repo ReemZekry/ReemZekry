@@ -19,11 +19,6 @@
 
 I work across the whole path: data, model, evaluation, and the interface someone actually uses. Most of my recent work is banking assistants and retrieval systems, where a wrong answer costs something, so the engineering goes into what happens when the model is wrong — guardrails, refusals, and numbers from an evaluation set rather than a claim in a README.
 
-## Now
-
-- **AI Lead at GDG**, since July 2026.
-- **AI Engineer**, most recently at **Teradata Egypt** (Jun – Nov 2026), before that **Orange** (Feb – Jun 2026).
-- Building in the open: [natural-language-to-sql-agent](https://github.com/ReemZekry/natural-language-to-sql-agent) puts three independent safety layers between an LLM and a database; [measured-rag-retrieval](https://github.com/ReemZekry/measured-rag-retrieval) compares dense, hybrid and re-ranked retrieval on the same 60 questions instead of arguing about which one is better.
 
 ## Community
 
@@ -34,9 +29,8 @@ I work across the whole path: data, model, evaluation, and the interface someone
 
 ## Education
 
-- **BSc Computer Science, AI major**, Benha University, Oct 2021 – Jul 2025. GPA 3.6/4.
-- **Graduation project:** PCOS diagnosis from medical imaging with deep learning and generative AI — 95.3% accuracy across 30,000 patients.
-
+- **BSc Computer Science, AI major**
+  
 ## How I work
 
 Prompting a model to be careful is not a control. A metric I did not measure is an opinion. An explanation is part of the deliverable, not a bonus.
