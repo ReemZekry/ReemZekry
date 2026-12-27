@@ -1,4 +1,4 @@
-# Reem Hatem Zekry
+# Reem Zekry
 
 Data Scientist | AI Engineer | AI Researcher
 
