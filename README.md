@@ -2,16 +2,31 @@
 
 <h1>Reem Zekry</h1>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1200&color=2F81F7&center=true&vCenter=true&width=520&lines=AI+Engineer+in+Cairo;LLM+systems+%C2%B7+RAG+%C2%B7+agents;I+measure+before+I+claim" alt="AI Engineer in Cairo — LLM systems, RAG, agents" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1200&color=2F81F7&center=true&vCenter=true&width=520&lines=AI+Engineer+in+Cairo;LLM+systems+%C2%B7+RAG+%C2%B7+agents;I+measure+before+I+claim" alt="AI Engineer — Data Scientist" />
 
 </div>
 
 ## About Me
+## About Me
 
-- AI engineer in Cairo, working on LLM systems: assistants, retrieval, classification, and the evaluation that tells you whether any of it works.
-- AI Lead at GDG since July 2026. Most recently an AI Engineer at Teradata Egypt (Jun – Nov 2026), before that at Orange (Feb – Jun 2026).
-- BSc Computer Science, AI major, Benha University (2021 – 2025), GPA 3.6/4. Graduation project: PCOS diagnosis from medical imaging with deep learning and generative AI, 95.3% accuracy across 30,000 patients.
-- I work end to end: data, model, evaluation, and the interface someone actually uses. Most of my work is in places where a wrong answer costs something, so guardrails and an evaluation set ship with the model, not after it.
+I'm a **Data Scientist and AI Engineer** passionate about engineering intelligent systems and turning complex ideas into practical AI solutions.
+
+My work spans **Machine Learning, Deep Learning, Generative AI, and Agentic AI**, with hands-on experience designing and developing LLM-powered applications, RAG pipelines, AI agents, and multi-agent systems.
+
+I enjoy exploring emerging AI technologies, experimenting with different architectures, evaluating model capabilities, and understanding not just how AI systems work, but how to make them more reliable, efficient, and production-ready.
+
+Beyond engineering, I'm actively involved in AI research and technical knowledge sharing, contributing to the AI community through speaking, mentoring, and technical initiatives.
+
+**Areas of Focus**
+- Artificial Intelligence & Machine Learning
+- Deep Learning & Neural Networks
+- Generative AI & Large Language Models
+- RAG & Knowledge-Based Systems
+- AI Agents & Multi-Agent Architectures
+- LLM Evaluation, Reliability & Guardrails
+- AI Research & Intelligent System Design
+
+Always curious about what's next in AI, and always interested in engineering what comes after.
 
 ## Technical Skills
 
