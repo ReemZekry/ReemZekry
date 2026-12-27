@@ -40,7 +40,7 @@ Three habits follow from that: a baseline before any change, a failure path for 
 
 ## Skills
 
-**LLM and agents** — Hugging Face Transformers, LangGraph, MCP, RAG, FAISS, prompt design, Mistral and Gemini APIs, Ollama
-**Deep learning** — PyTorch, TensorFlow, Keras, OpenCV
-**Data** — Python, SQL, pandas, NumPy, Matplotlib, Seaborn
-**Deployment** — FastAPI, Docker, Git
+- **LLM and agents** — Hugging Face Transformers, LangGraph, MCP, RAG, FAISS, prompt design, Mistral and Gemini APIs, Ollama
+- **Deep learning** — PyTorch, TensorFlow, Keras, OpenCV
+- **Data** — Python, SQL, pandas, NumPy, Matplotlib, Seaborn
+- **Deployment** — FastAPI, Docker, Git
