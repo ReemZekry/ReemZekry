@@ -2,7 +2,7 @@
 
 <h1>Reem Zekry</h1>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1200&color=2F81F7&center=true&vCenter=true&width=520&lines=AI+Engineer;Data+%C2%B7+Scientist+%C2%B7;I+measure+before+I+claim" alt="AI Engineer" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1200&color=2F81F7&center=true&vCenter=true&width=520&lines=AI+Engineer;Data+Scientist;I+measure+before+I+claim" alt="AI Engineer" />
 
 </div>
 
