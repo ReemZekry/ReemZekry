@@ -31,19 +31,6 @@ I work across the whole path: data, model, evaluation, and the interface someone
 
 - **BSc Computer Science, AI major**
   
-## How I work
-
-Prompting a model to be careful is not a control. A metric I did not measure is an opinion. An explanation is part of the deliverable, not a bonus.
-
-Three habits follow from that: a baseline before any change, a failure path for anything that can act on real data, and the evaluation set checked in next to the code.
-
-## Process
-
-1. **Frame it as a number.** What the question is, what the metric is, what counts as wrong.
-2. **Build the smallest pipeline that produces that number.**
-3. **Measure the baseline** before touching the model.
-4. **Harden the expensive failure** — guardrail, refusal or human confirmation — and leave the cheap ones alone.
-5. **Ship the evaluation with the code**, so the result can be re-run and argued with.
 
 ## Skills
 
