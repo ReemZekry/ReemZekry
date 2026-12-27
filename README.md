@@ -1,138 +1,46 @@
 # Reem Zekry
 
-Data Scientist | AI Engineer | AI Researcher
+AI engineer in Cairo. I build LLM systems — assistants, retrieval, classification — and I ship the evaluation and the guardrails with them, not after them.
 
-Focused on building intelligent AI systems using Deep Learning, Machine Learning, Data Science, and Generative AI to solve real-world healthcare and business challenges.
+[LinkedIn](https://www.linkedin.com/in/reemhatemzekry) · [GitHub](https://github.com/ReemZekry) · [Kaggle](https://www.kaggle.com/reemhatemzekry)
 
----
+I work across the whole path: data, model, evaluation, and the interface someone actually uses. Most of my recent work is banking assistants and retrieval systems, where a wrong answer costs something, so the engineering goes into what happens when the model is wrong — guardrails, refusals, and numbers from an evaluation set rather than a claim in a README.
 
-## About Me
+## Now
 
-I am an AI Engineer and Data Scientist passionate about developing impactful AI solutions and conducting research in advanced artificial intelligence domains.
+- **AI Lead at GDG**, since July 2026.
+- **AI Engineer**, most recently at **Teradata Egypt** (Jun – Nov 2026), before that **Orange** (Feb – Jun 2026).
+- Building in the open: [natural-language-to-sql-agent](https://github.com/ReemZekry/natural-language-to-sql-agent) puts three independent safety layers between an LLM and a database; [measured-rag-retrieval](https://github.com/ReemZekry/measured-rag-retrieval) compares dense, hybrid and re-ranked retrieval on the same 60 questions instead of arguing about which one is better.
 
-My interests include:
-- Data Science
-- Deep Learning & Neural Networks
-- Generative AI & Agentic Systems
-- Multimodal AI Systems
-- Explainable Artificial Intelligence (XAI)
-- Medical Image Processing
-- Reinforcement Learning
+## Community
 
-I enjoy transforming research ideas into scalable and practical applications with a strong focus on innovation, optimization, and real-world impact.
+- Project Management Team Lead, Enactus Benha (Nov 2024 – Aug 2025)
+- Tech Lead, Google Developer Student Clubs (Jul 2022 – Jul 2023), AI Technical before that (Sep 2021 – Jul 2022)
+- Scientific member, IEEE
+- Judge at AI and robotics competitions
 
----
+## Education
 
-## Research Interests
+- **BSc Computer Science, AI major**, Benha University, Oct 2021 – Jul 2025. GPA 3.6/4.
+- **Graduation project:** PCOS diagnosis from medical imaging with deep learning and generative AI — 95.3% accuracy across 30,000 patients.
 
-- Deep Learning Architectures
-- Medical AI & Healthcare Systems
-- Computer Vision & Image Processing
-- Reinforcement Learning
-- Explainable AI (XAI)
-- Multimodal Learning
-- Intelligent Decision Systems
-- AI for Healthcare & Accessibility
+## How I work
 
----
+Prompting a model to be careful is not a control. A metric I did not measure is an opinion. An explanation is part of the deliverable, not a bonus.
 
-## Publications & Research
+Three habits follow from that: a baseline before any change, a failure path for anything that can act on real data, and the evaluation set checked in next to the code.
 
-Research contributions and publications in:
-- Deep Learning
-- Computer Vision
-- Image Processing
-- Reinforcement Learning
-- Artificial Intelligence Applications
+## Process
 
-Currently working on advanced AI research focused on healthcare technologies, intelligent systems, and scalable AI applications.
+1. **Frame it as a number.** What the question is, what the metric is, what counts as wrong.
+2. **Build the smallest pipeline that produces that number.**
+3. **Measure the baseline** before touching the model.
+4. **Harden the expensive failure** — guardrail, refusal or human confirmation — and leave the cheap ones alone.
+5. **Ship the evaluation with the code**, so the result can be re-run and argued with.
 
----
+## Skills
 
-## Featured Projects
-
-### PCOS/PCOD Detection System
-
-AI-powered healthcare system for early detection of PCOS and PCOD using ultrasound imaging and clinical data.
-
-- Built deep learning models for medical image classification
-- Applied preprocessing, augmentation, and feature extraction techniques
-- Integrated structured clinical data with imaging analysis
-- Focused on early diagnosis and healthcare accessibility
-- Developed scalable AI workflows for healthcare applications
-
----
-
-### FaultLens — AI-Powered Fault Detection System
-
-Advanced AI system designed for intelligent fault detection and analysis using Deep Learning and Computer Vision techniques.
-
-- Developed deep learning models for automated fault classification
-- Applied image processing and feature extraction techniques
-- Built scalable AI pipelines for detection and prediction
-- Focused on industrial AI applications and intelligent monitoring systems
-- Improved detection accuracy and automated analysis workflows
-
----
-
-### Data Science & Analytics Projects
-
-Projects involving predictive modeling, analytics, and intelligent data-driven systems.
-
-- Data preprocessing and feature engineering
-- Machine learning model development
-- Statistical analysis and data visualization
-- Business intelligence and predictive analytics
-- End-to-end data analysis workflows
-
----
-
-## Technical Skills
-
-### AI & Machine Learning
-Python, TensorFlow, PyTorch, Scikit-learn, OpenCV, Keras
-
-### Data Science & Analytics
-Pandas, NumPy, Matplotlib, Seaborn, SQL
-
-### Development & Deployment
-FastAPI, Git, Docker
-
-### Research Areas
-Generative AI, Agentic AI, Deep Learning, Computer Vision, Reinforcement Learning, Image Processing, Medical AI
-
----
-
-## Leadership & Activities
-
-- Scientific Member at Google DSC
-- Project Manager at Enactus BU
-- Scientific Member at IEEE
-- Team Leader of an AI Healthcare Graduation Project
-- Judge at AI & Robotics Competitions
-- Research Collaboration in AI and Healthcare Technologies
-- Active Contributor in AI Research and Innovation Communities
-
----
-
-## Current Focus
-
-- Scalable AI Systems
-- Advanced Deep Learning Models
-- Medical Image Analysis
-- AI Research & Publications
-- Intelligent Healthcare Applications
-- Generative AI & Agentic Systems
-
----
-
-## Connect With Me
-
-- LinkedIn: www.linkedin.com/in/reemhatemzekry
-- GitHub: https://github.com/eng-reemhatemzekry
-
----
-
-## Motto
-
-> “Building intelligent systems that create meaningful real-world impact through AI and research.”
+**LLM and agents** — Hugging Face Transformers, LangGraph, MCP, RAG, FAISS, prompt design, Mistral and Gemini APIs, Ollama
+**Deep learning** — PyTorch, TensorFlow, Keras, OpenCV
+**Data** — Python, SQL, pandas, NumPy, Matplotlib, Seaborn
+**Deployment** — FastAPI, Docker, Git
