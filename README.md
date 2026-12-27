@@ -45,18 +45,21 @@
 
 ## Experience
 
-**AI Engineer · Teradata Egypt** — Jun 2026 – Nov 2026
+**Data Scientist · Orange innovation egypt** —
 
-- LangGraph agents over the official `teradata-mcp-server`: tool selection by the model, Teradata's native vector store for FAQ retrieval, and per-customer isolation enforced in the database rather than in the prompt.
-- Guardrails on both sides of the agent, with the threat model written down next to the code.
+**AI Engineer intern · NTI** —
 
-**Earlier:** AI Engineer at Orange (Feb – Jun 2026) · AI trainee on the NTI HireReady programme (Oct – Dec 2025) · Intern at CIB (Aug – Sep 2023).
+**AI intern · CIB** —
+
 
 **Leadership**
 
-- Project Management Team Lead, Enactus Benha (Nov 2024 – Aug 2025)
-- Tech Lead, Google Developer Student Clubs (Jul 2022 – Jul 2023), AI Technical before that (Sep 2021 – Jul 2022)
-- Scientific member, IEEE; judge at AI and robotics competitions
+- AI Lead, GDG (Jul 2026 – present)
+- Project Management Team Lead, Enactus (Nov 2024 – Aug 2025)
+- Tech Lead, Google DSC (Jul 2022 – Jul 2023)
+- AI Technical, Google DSC (Sep 2021 – Jul 2022)
+- judge at AI and robotics competitions
+- Scientific member, IEEE
 
 ## Connect
 
