@@ -87,6 +87,6 @@ Always curious about what's next in AI, and always interested in engineering wha
 
 <div align="center">
 
-> Building intelligent systems that create meaningful real-world impact through AI and research.
+> Building intelligent systems that create meaningful real-world impact through Data, AI and research.
 
 </div>
