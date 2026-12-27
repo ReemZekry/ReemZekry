@@ -1,51 +1,74 @@
-<h1 align="center">Reem Zekry</h1>
+<div align="center">
 
-<p align="center">
-  <b>AI engineer in Cairo</b> &middot; LLM systems, retrieval, evaluation
-</p>
+<h1>Reem Zekry</h1>
 
-<p align="center">
-  I build assistants and retrieval systems where a wrong answer costs something,<br/>
-  and I ship the evaluation and the guardrails alongside them.
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1200&color=2F81F7&center=true&vCenter=true&width=520&lines=AI+Engineer+in+Cairo;LLM+systems+%C2%B7+RAG+%C2%B7+agents;I+measure+before+I+claim" alt="AI Engineer in Cairo — LLM systems, RAG, agents" />
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/reemhatemzekry"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-reemhatemzekry-0A66C2?style=flat-square&logoColor=white"></a>
-  <a href="https://github.com/ReemZekry"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-ReemZekry-181717?style=flat-square&logo=github&logoColor=white"></a>
-  <a href="https://www.kaggle.com/reemhatemzekry"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-reemhatemzekry-20BEFF?style=flat-square&logo=kaggle&logoColor=white"></a>
-</p>
+</div>
+
+## About Me
+
+- AI engineer in Cairo, working on LLM systems: assistants, retrieval, classification, and the evaluation that tells you whether any of it works.
+- AI Lead at GDG since July 2026. Most recently an AI Engineer at Teradata Egypt (Jun – Nov 2026), before that at Orange (Feb – Jun 2026).
+- BSc Computer Science, AI major, Benha University (2021 – 2025), GPA 3.6/4. Graduation project: PCOS diagnosis from medical imaging with deep learning and generative AI, 95.3% accuracy across 30,000 patients.
+- I work end to end: data, model, evaluation, and the interface someone actually uses. Most of my work is in places where a wrong answer costs something, so guardrails and an evaluation set ship with the model, not after it.
+
+## Technical Skills
+
+**Languages and APIs**
+
+<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img alt="SQL" src="https://img.shields.io/badge/SQL-4479A1?style=flat-square"> <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white"> <img alt="REST APIs" src="https://img.shields.io/badge/REST%20APIs-005571?style=flat-square">
+
+**ML and deep learning**
+
+<img alt="scikit-learn" src="https://img.shields.io/badge/scikit-learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"> <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"> <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"> <img alt="Keras" src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white"> <img alt="Hugging Face Transformers" src="https://img.shields.io/badge/Hugging%20Face%20Transformers-FFD21E?style=flat-square&logo=hugging-face&logoColor=000000">
+
+**LLM engineering**
+
+<img alt="OpenAI API" src="https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square"> <img alt="Gemini API" src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=google-gemini&logoColor=white"> <img alt="Mistral API" src="https://img.shields.io/badge/Mistral%20API-FA520F?style=flat-square&logo=mistral-ai&logoColor=white"> <img alt="prompt engineering" src="https://img.shields.io/badge/prompt%20engineering-6E40C9?style=flat-square"> <img alt="embeddings" src="https://img.shields.io/badge/embeddings-0B7285?style=flat-square"> <img alt="fine-tuning" src="https://img.shields.io/badge/fine-tuning-B45309?style=flat-square"> <img alt="small language models" src="https://img.shields.io/badge/small%20language%20models-1F6FEB?style=flat-square">
+
+**Agents and retrieval**
+
+<img alt="LangChain" src="https://img.shields.io/badge/LangChain-7FC8FF?style=flat-square&logo=langchain&logoColor=000000"> <img alt="LlamaIndex" src="https://img.shields.io/badge/LlamaIndex-7B61FF?style=flat-square"> <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-7FC8FF?style=flat-square&logo=langgraph&logoColor=000000"> <img alt="CrewAI" src="https://img.shields.io/badge/CrewAI-FF5A50?style=flat-square&logo=crewai&logoColor=white"> <img alt="multi-agent systems" src="https://img.shields.io/badge/multi-agent%20systems-7C3AED?style=flat-square"> <img alt="tool calling" src="https://img.shields.io/badge/tool%20calling-0F766E?style=flat-square"> <img alt="MCP" src="https://img.shields.io/badge/MCP-000000?style=flat-square&logo=model-context-protocol&logoColor=white"> <img alt="A2A" src="https://img.shields.io/badge/A2A-9333EA?style=flat-square"> <img alt="RAG" src="https://img.shields.io/badge/RAG-4B0082?style=flat-square"> <img alt="FAISS" src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square"> <img alt="ChromaDB" src="https://img.shields.io/badge/ChromaDB-FF6B35?style=flat-square"> <img alt="RAGAS" src="https://img.shields.io/badge/RAGAS-2E7D32?style=flat-square">
+
+**AI safety**
+
+<img alt="LLM Guard" src="https://img.shields.io/badge/LLM%20Guard-B91C1C?style=flat-square"> <img alt="NeMo Guardrails" src="https://img.shields.io/badge/NeMo%20Guardrails-76B900?style=flat-square&logo=nvidia&logoColor=white"> <img alt="prompt-injection defence" src="https://img.shields.io/badge/prompt-injection%20defence-991B1B?style=flat-square">
+
+**Data and analytics**
+
+<img alt="pandas" src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white"> <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"> <img alt="Matplotlib" src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square"> <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square">
+
+**Serving and MLOps**
+
+<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"> <img alt="Flask" src="https://img.shields.io/badge/Flask-3BABC3?style=flat-square&logo=flask&logoColor=white"> <img alt="MLflow" src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white"> <img alt="ONNX" src="https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white"> <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"> <img alt="Docker" src="https://img.shields.io/badge/Docker-6172FF?style=flat-square&logo=docker&logoColor=white"> <img alt="Git" src="https://img.shields.io/badge/Git-F03C2E?style=flat-square&logo=git&logoColor=white">
+
+## Experience
+
+**AI Engineer · Teradata Egypt** — Jun 2026 – Nov 2026
+
+- LangGraph agents over the official `teradata-mcp-server`: tool selection by the model, Teradata's native vector store for FAQ retrieval, and per-customer isolation enforced in the database rather than in the prompt.
+- Guardrails on both sides of the agent, with the threat model written down next to the code.
+
+**Earlier:** AI Engineer at Orange (Feb – Jun 2026) · AI trainee on the NTI HireReady programme (Oct – Dec 2025) · Intern at CIB (Aug – Sep 2023).
+
+**Leadership**
+
+- AI Lead, GDG (Jul 2026 – present)
+- Project Management Team Lead, Enactus Benha (Nov 2024 – Aug 2025)
+- Tech Lead, Google Developer Student Clubs (Jul 2022 – Jul 2023), AI Technical before that (Sep 2021 – Jul 2022)
+- Scientific member, IEEE; judge at AI and robotics competitions
+
+## Connect
+
+<a href="https://www.linkedin.com/in/reemhatemzekry"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-reemhatemzekry-0A66C2?style=flat-square&logoColor=white"></a>
+<a href="https://github.com/ReemZekry"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-ReemZekry-181717?style=flat-square&logo=github&logoColor=white"></a>
+<a href="https://www.kaggle.com/reemhatemzekry"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-reemhatemzekry-20BEFF?style=flat-square&logo=kaggle&logoColor=white"></a>
 
 ---
 
-I work across the whole path: data, model, evaluation, and the interface someone actually uses. Most of my recent work is banking assistants and retrieval systems, where a wrong answer costs something, so the engineering goes into what happens when the model is wrong — guardrails, refusals, and numbers from an evaluation set rather than a claim in a README.
+<div align="center">
 
+> Building intelligent systems that create meaningful real-world impact through AI and research.
 
-## Community
-
-- Project Management Team Lead, Enactus Benha (Nov 2024 – Aug 2025)
-- Tech Lead, Google Developer Student Clubs (Jul 2022 – Jul 2023), AI Technical before that (Sep 2021 – Jul 2022)
-- Scientific member, IEEE
-- Judge at AI and robotics competitions
-
-## Education
-
-- **BSc Computer Science, AI major**
-  
-
-## Skills
-
-**LLM and agents**
-
-<img alt="Hugging Face Transformers" src="https://img.shields.io/badge/Hugging%20Face%20Transformers-FFD21E?style=flat-square&logo=hugging-face&logoColor=000000"> <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-7FC8FF?style=flat-square&logo=langgraph&logoColor=000000"> <img alt="MCP" src="https://img.shields.io/badge/MCP-000000?style=flat-square&logo=model-context-protocol&logoColor=white"> <img alt="RAG" src="https://img.shields.io/badge/RAG-4B0082?style=flat-square"> <img alt="FAISS" src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square"> <img alt="prompt design" src="https://img.shields.io/badge/prompt%20design-555555?style=flat-square"> <img alt="Mistral API" src="https://img.shields.io/badge/Mistral%20API-FA520F?style=flat-square&logo=mistral-ai&logoColor=white"> <img alt="Gemini API" src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=google-gemini&logoColor=white"> <img alt="Ollama" src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white">
-
-**Deep learning**
-
-<img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"> <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"> <img alt="Keras" src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white"> <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white">
-
-**Data**
-
-<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img alt="SQL" src="https://img.shields.io/badge/SQL-4479A1?style=flat-square"> <img alt="pandas" src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white"> <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"> <img alt="Matplotlib" src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square"> <img alt="Seaborn" src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square">
-
-**Deployment**
-
-<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"> <img alt="Docker" src="https://img.shields.io/badge/Docker-6172FF?style=flat-square&logo=docker&logoColor=white"> <img alt="Git" src="https://img.shields.io/badge/Git-F03C2E?style=flat-square&logo=git&logoColor=white">
+</div>
