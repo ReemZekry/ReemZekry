@@ -8,7 +8,7 @@
 
 ## About Me
 
-I'm an **AI Engineer and Researcher** passionate about engineering intelligent systems and turning complex ideas into practical AI solutions.
+I'm a **Data Scientist and AI Engineer** passionate about engineering intelligent systems and turning complex ideas into practical AI solutions.
 
 My work spans **Machine Learning, Deep Learning, Generative AI, and Agentic AI**, with hands-on experience designing and developing LLM-powered applications, RAG pipelines, AI agents, and multi-agent systems.
 
@@ -58,20 +58,23 @@ Always curious about what's next in AI, and always interested in engineering wha
 
 ## Experience
 
-**Data Scientist · Orange innovation egypt** —
+**Artificial Intelligence Instructor | NTI**
 
-**AI Engineer intern · NTI** —
+**Data Scientist | Orange innovation egypt** 
 
-**AI intern · CIB** —
+**AI Engineer intern | NTI** 
+
+**AI intern | CIB** 
 
 
-**Leadership**
+## Leadership
 
 - AI Lead, GDG (Jul 2026 – present)
-- Project Management Team Lead, Enactus (Nov 2024 – Aug 2025)
-- Tech Lead, Google DSC (Jul 2022 – Jul 2023)
-- AI Technical, Google DSC (Sep 2021 – Jul 2022)
+- Project Management Team Lead, Enactus (2024 – 2025)
+- Tech Lead, Google DSC (2022 – 2023)
+- AI Technical, Google DSC (2021 – 2022)
 - judge at AI and robotics competitions
+- PR lead, ICPC (2021 - 2022)
 - Scientific member, IEEE
 
 ## Connect
