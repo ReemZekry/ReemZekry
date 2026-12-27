@@ -7,7 +7,6 @@
 </div>
 
 ## About Me
-## About Me
 
 I'm a **Data Scientist and AI Engineer** passionate about engineering intelligent systems and turning complex ideas into practical AI solutions.
 
