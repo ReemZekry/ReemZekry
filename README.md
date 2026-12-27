@@ -2,30 +2,16 @@
 
 <h1>Reem Zekry</h1>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1200&color=2F81F7&center=true&vCenter=true&width=520&lines=AI+Engineer;Data+Scientist;I+measure+before+I+claim" alt="AI Engineer — Data Scientist" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1200&color=2F81F7&center=true&vCenter=true&width=520&lines=AI+Engineer+in+Cairo;LLM+systems+%C2%B7+RAG+%C2%B7+agents;I+measure+before+I+claim" alt="AI Engineer in Cairo — LLM systems, RAG, agents" />
 
 </div>
 
 ## About Me
 
-I'm a **Data Scientist and AI Engineer** passionate about engineering intelligent systems and turning complex ideas into practical AI solutions.
-
-My work spans **Machine Learning, Deep Learning, Generative AI, and Agentic AI**, with hands-on experience designing and developing LLM-powered applications, RAG pipelines, AI agents, and multi-agent systems.
-
-I enjoy exploring emerging AI technologies, experimenting with different architectures, evaluating model capabilities, and understanding not just how AI systems work, but how to make them more reliable, efficient, and production-ready.
-
-Beyond engineering, I'm actively involved in AI research and technical knowledge sharing, contributing to the AI community through speaking, mentoring, and technical initiatives.
-
-**Areas of Focus**
-- Artificial Intelligence & Machine Learning
-- Deep Learning & Neural Networks
-- Generative AI & Large Language Models
-- RAG & Knowledge-Based Systems
-- AI Agents & Multi-Agent Architectures
-- LLM Evaluation, Reliability & Guardrails
-- AI Research & Intelligent System Design
-
-Always curious about what's next in AI, and always interested in engineering what comes after.
+- AI engineer in Cairo, working on LLM systems: assistants, retrieval, classification, and the evaluation that tells you whether any of it works.
+- AI Lead at GDG, Google Developer Group, since July 2026.
+- Public speaker at DevFest and other events, and 500+ learners taught in data science and artificial intelligence.
+- BSc Computer Science, AI major, Benha University (2021 – 2025), GPA 3.6/4 — graduation project on PCOS diagnosis from medical imaging, 95.3% accuracy across 30,000 patients.
 
 ## Technical Skills
 
@@ -68,7 +54,6 @@ Always curious about what's next in AI, and always interested in engineering wha
 
 **Leadership**
 
-- AI Lead, GDG (Jul 2026 – present)
 - Project Management Team Lead, Enactus Benha (Nov 2024 – Aug 2025)
 - Tech Lead, Google Developer Student Clubs (Jul 2022 – Jul 2023), AI Technical before that (Sep 2021 – Jul 2022)
 - Scientific member, IEEE; judge at AI and robotics competitions
